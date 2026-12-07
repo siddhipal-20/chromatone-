@@ -1,0 +1,6 @@
+{
+  "name": "Chromatone",
+  "description": "An AI-augmented synesthetic soundscape canvas translating live audio inputs into real-time generative digital art through Digital Signal Processing and Gemini AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
